@@ -1,0 +1,11 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Secrets
+.env
+*.key
+*.pem
